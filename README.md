@@ -5,7 +5,3 @@
 Contact with me:
 
 <a href="https://t.me/Flopp">![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)</a>
-
-LeetCode:
-
-![LeetCode Stats](https://leetcard.jacoblin.cool/ArtPos?theme=dark&font=Noto%20Serif%20Hebrew&ext=activity)
